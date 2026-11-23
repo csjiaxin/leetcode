@@ -45,6 +45,8 @@ func LevelOrder(root *TreeNode) [][]int {
 
 ## 模板二：显式栈中序与 BST 验证
 
+若希望前序、中序、后序都用同一骨架，见[统一非递归遍历专题](../iterative_traversal/README.md)。下方保留只存左链的中序写法，适合 BST 排名查询与可暂停的迭代器。
+
 ```go
 func Inorder(root *TreeNode) []int {
     result := []int{}
